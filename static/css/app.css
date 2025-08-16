@@ -1,0 +1,1 @@
+:root{--brand:#1d4ed8;} a{color:var(--brand);} .btn{background:var(--brand);color:white;padding:.5rem .75rem;border-radius:.5rem}
